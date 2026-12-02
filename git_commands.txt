@@ -1,0 +1,10 @@
+git init
+git status
+clear
+git add
+git add .
+git commit -m "added testing files"
+rm testing.py
+ls
+git restore testing.py
+git rm --cached testing.py
