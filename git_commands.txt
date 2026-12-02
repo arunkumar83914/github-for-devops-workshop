@@ -8,3 +8,7 @@ rm testing.py
 ls
 git restore testing.py
 git rm --cached testing.py
+git remote add origin
+git remote -v
+git remote set-url origin
+git push origin main
